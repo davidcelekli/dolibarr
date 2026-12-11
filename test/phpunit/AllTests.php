@@ -350,6 +350,8 @@ class AllTests
 
 		require_once dirname(__FILE__).'/PricesTest.php';
 		$suite->addTestSuite('PricesTest');
+		require_once dirname(__FILE__).'/CalculPriceTotalTest.php';
+		$suite->addTestSuite('CalculPriceTotalTest');
 
 		require_once dirname(__FILE__).'/DiscountTest.php';
 		$suite->addTestSuite('DiscountTest');
